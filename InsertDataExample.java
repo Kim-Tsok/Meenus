@@ -5,12 +5,12 @@ import java.sql.SQLException;
 
 public class InsertDataExample {
     public static void main(String[] args) {
-        String jdbcUrl = "jdbc:sqlite:/path/to/your/mydb.db";
+        String jdbcUrl = "jdbc:sqlite:meenus.db";
 
         try {
             Connection connection = DriverManager.getConnection(jdbcUrl);
 
-            String insertQuery = "INSERT INTO customers (first_name, last_name) VALUES (?, ?, ?)";
+            String insertQuery = "INSERT INTO customers (first_name, last_name) VALUES (?, ?)";
             PreparedStatement preparedStatement = connection.prepareStatement(insertQuery);
             preparedStatement.setString(1, "John");
             preparedStatement.setString(2, "Doe");
