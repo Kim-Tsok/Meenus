@@ -16,7 +16,7 @@ public class Main {
                         rs.getInt("id"),
                         rs.getString("first_name"),
                         rs.getString("last_name"),
-                        rs.getInt("bvn")
+                        rs.getString("bvn")
                 );
             }
         } catch (SQLException e) {
