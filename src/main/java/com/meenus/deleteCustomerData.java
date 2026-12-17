@@ -1,3 +1,5 @@
+package com.meenus;
+
 import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.util.Scanner;
@@ -11,7 +13,7 @@ public class deleteCustomerData {
         Scanner input = new Scanner(System.in);
 
         System.out.print("What's the customer id? ");
-        id = input.nextInt();
+        id =  input.nextInt();
 
         
         try (var conn = DriverManager.getConnection(url);
